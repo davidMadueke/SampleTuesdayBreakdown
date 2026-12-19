@@ -41,7 +41,7 @@ A cluster of Chops from one Source, taken from one stretch of that recording. A 
 _Avoid_: Section, excerpt, scene
 
 **Chop**:
-A contiguous region of a Source, placed on the Beat's grid with a start and a length. The length is how the Chop is time-stretched. Each Chop has a pitch in semitones, may play in reverse, and may pass through a static lowpass, highpass, or bandpass filter with a cutoff.
+A contiguous region of a Source, placed on the Beat's grid with a start and a length. The length is how the Chop is time-stretched. Each Chop has a pitch in semitones, may play in reverse, and may pass through a static lowpass, highpass, or bandpass filter with a cutoff. A Chop longer than the global duration cap is truncated at that limit with a fade-out in both its Passage and its Flip. That cap is 15 seconds unless it has been changed.
 _Avoid_: Sample, slice, region
 
 **Flip**:
